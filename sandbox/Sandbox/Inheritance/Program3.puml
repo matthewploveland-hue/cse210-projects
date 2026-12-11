@@ -1,0 +1,42 @@
+@startuml Scripture
+
+class Program {
+    + Main() : void
+}
+
+class Event {
+    - _title : string
+    - _description : string
+    - _date : int
+    - _time : int
+    - _address : Address
+    
+}
+
+class Lecture {
+    - _speakerName : string
+    - _capacity : int
+}
+
+class Reception {
+    - _emailRSVP : string
+}
+
+class OutdoorGathering {
+    - _weather : string
+}
+
+class Address {
+    - _streetAddress : string
+    - _city : string
+    - _state : string
+    - _country : string
+    + DisplayAddress() : string
+}
+
+Program <|-- Event
+Event <|-- Lecture
+Event <|-- Reception
+Event <|-- OutdoorGathering
+Event <|-- Address
+@enduml

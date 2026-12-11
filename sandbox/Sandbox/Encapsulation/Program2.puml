@@ -1,0 +1,42 @@
+@startuml Scripture
+
+class Program {
+    + Main() : void
+}
+class Order {
+    - _products : List<Product> 
+    - _customers : List<Customer> 
+    + CalculateCost() : int
+    + PackingLabel() : string
+    + ShippingLabel() : string
+
+}
+class Product {
+    - _name : string
+    - _productID : int
+    - _price : float
+    - _quantity : int
+    
+}
+class Customer {
+    - _name : string
+    - _address : Address
+    + ShowInternational() : bool
+
+}
+
+class Address {
+    - _streetAddress : string
+    - _city : string
+    - _state : string
+    - _country : string
+    + DisplayAddress() : string
+}
+
+Program <|-- Order
+Program <|-- Product
+Program <|-- Customer
+Program <|-- Address
+
+
+@enduml
