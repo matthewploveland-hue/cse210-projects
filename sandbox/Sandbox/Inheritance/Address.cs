@@ -12,24 +12,8 @@ class Address {
         _zipCode = zipCode;
         _country = country;
     }
-    public string GetCountry()
-    {
-        return _country;
-        //maybe delete
-    }
     public string DisplayAddress()
     {
         return $"Address:\n{_streetAddress}\n{_city}, {_state} {_zipCode}\n{_country}";
     }    
-    // public bool IsInUSA()
-    // {
-    //     if (_country == "USA" || _country == "United States" || _country == "United States of America")
-    //     {
-    //         return false;
-    //     }
-    //     else
-    //     {
-    //         return true;
-    //     }
-    // }
 }
