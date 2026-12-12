@@ -35,8 +35,6 @@ class Program
         Console.WriteLine(reception.DisplayFullDetails());
         Console.WriteLine("~~~");
         Console.WriteLine(reception.DisplaySimpleDetails());
-        Console.WriteLine();
-        Console.WriteLine();
 
     }
 
