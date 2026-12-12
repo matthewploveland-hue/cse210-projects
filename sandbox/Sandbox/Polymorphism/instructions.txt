@@ -4,7 +4,8 @@ The local fitness center has hired you to write an app for their customers to tr
 Running
 Stationary Bicycles
 Swimming in the lap pool
-For any activity, the app must track the the date and the length of the activity (in minutes). For each specific activity, it must also track the following:
+For any activity, the app must track the the date and the length of the activity (in minutes). For each specific activity, 
+it must also track the following:
 
 Running: distance
 Cycling: speed
@@ -17,17 +18,22 @@ The pace (minutes per mile or minutes per kilometer)
 A summary in the form of:
 03 Nov 2022 Running (30 min)- Distance 3.0 miles, Speed 6.0 mph, Pace: 10.0 min per mile
 03 Nov 2022 Running (30 min): Distance 4.8 km, Speed: 9.6 kph, Pace: 6.25 min per km
-You may choose if your program uses miles or kilometers (you do not need to handle both). In either case the length of a lap in the lap pool is 50 meters.
+You may choose if your program uses miles or kilometers (you do not need to handle both). In either case the length of a lap 
+in the lap pool is 50 meters.
 
 Program Specification
-Write a program that has a base Activity class and then has a derived class for each of the three activities. The base class should contain any attributes that are shared among all activities. Then, each derived class can define any additional attributes.
+Write a program that has a base Activity class and then has a derived class for each of the three activities. The base class 
+should contain any attributes that are shared among all activities. Then, each derived class can define any additional attributes.
 
-In addition, the base class should contain virtual methods for getting the distance, speed, pace. These methods should be overridden in the derived classes.
+In addition, the base class should contain virtual methods for getting the distance, speed, pace. These methods should be overridden 
+in the derived classes.
 
 Finally, you should provide a GetSummary method to produce a string with all the summary information.
-Remember that the summary method can make use of the other methods to produce its result. This method should be available for all classes, so it should be defined in the base class (you can override it in the derived classes if needed, but it may not need to be...).
+Remember that the summary method can make use of the other methods to produce its result. This method should be available for all 
+classes, so it should be defined in the base class (you can override it in the derived classes if needed, but it may not need to be...).
 
-Once you have the classes in place, write a program that creates at least one activity of each type. Put each of these activities in the same list. Then iterate through this list and call the GetSummary method on each item and display the results.
+Once you have the classes in place, write a program that creates at least one activity of each type. Put each of these activities 
+in the same list. Then iterate through this list and call the GetSummary method on each item and display the results.
 
 In addition, your program must:
 
